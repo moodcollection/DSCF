@@ -22,6 +22,7 @@ and remove the div's `role` and `aria-label`. Gallery images: swap `placeholder.
 - [x] Home hero photo: Shakirah's story photo; Teen Mothers feature box: Esther's photo (2 Dec 2026). Swap in new teen-mum photos from Dorcas when they arrive
 - [x] Netlify Forms: form detection switched on and email notification to Deethesamaritanmother@gmail.com added (2 Dec 2026). Gmail inbox must confirm Netlify's verification email before notifications are sent
 - [ ] Gallery: 4 real photos for now (Shakirah, Esther, Malita Isha, Kilisiru); empty tiles removed 2 Dec 2026. Add new field photos from Dorcas
+- [x] Google Search Console: deethesamaritan.org verified (keep the google-site-verification TXT record in Cloudflare) and sitemap submitted (2 Dec 2026). Add Dorcas as an owner later
 - [x] WhatsApp button removed (2 Dec 2026): not requested by Dorcas. Can be added back if she wants it and supplies a number
 - [ ] Photos & videos (+ Luganda subtitle translations)
 - [x] Address for the Google Map (About + Contact): office at Kitemu Central, Kyengera, Wakiso; P.O. Box 209871 Kampala GPO (2 Dec 2026)
