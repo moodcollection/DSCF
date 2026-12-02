@@ -29,6 +29,7 @@ and remove the div's `role` and `aria-label`. Gallery images: swap `placeholder.
 - [x] Team: Dorcas and Asiimwe for now (third card removed 23 Nov 2026). Communities line on About now general (Kilisiru / Kitemu, Kyengera)
 - [x] Registration: CBO Reg. No. WCBO/26/159 (Wakiso District, expires 8 Feb 2028, renew before then) + URSB company name. Company number not shown (not required)
 - [ ] Confirm drafted values and FAQ answers marked `[Dorcas to confirm …]`
-- [ ] Domain → then add sitemap.xml and absolute `og:image` URL, and add the website address to the funding proposal's last page (next to the email)
+- [x] Domain: deethesamaritan.org (Cloudflare, 2 Dec 2026). sitemap.xml, canonical + og:url, absolute og:image and the website address on the funding proposal all added
+- [ ] Connect deethesamaritan.org to Netlify (DNS in Cloudflare) and set it as the primary domain
 
 Scripture: NKJV (copyright notice in the footer).
