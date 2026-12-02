@@ -30,6 +30,6 @@ and remove the div's `role` and `aria-label`. Gallery images: swap `placeholder.
 - [x] Registration: CBO Reg. No. WCBO/26/159 (Wakiso District, expires 8 Feb 2028, renew before then) + URSB company name. Company number not shown (not required)
 - [ ] Confirm drafted values and FAQ answers marked `[Dorcas to confirm …]`
 - [x] Domain: deethesamaritan.org (Cloudflare, 2 Dec 2026). sitemap.xml, canonical + og:url, absolute og:image and the website address on the funding proposal all added
-- [ ] Connect deethesamaritan.org to Netlify (DNS in Cloudflare) and set it as the primary domain
+- [x] deethesamaritan.org connected (Cloudflare CNAMEs @ and www → dscf.netlify.app, DNS only), primary domain on Netlify, HTTPS live (2 Dec 2026)
 
 Scripture: NKJV (copyright notice in the footer).
