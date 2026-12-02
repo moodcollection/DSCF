@@ -19,7 +19,7 @@ replace the `<span class="photo__label">…</span>` with `<img src="assets/image
 and remove the div's `role` and `aria-label`. Gallery images: swap `placeholder.svg` for the real file.
 
 ## Still needed from Dorcas (search the code for `TODO` and `[`)
-- [x] Home hero photo: Shakirah's story photo (2 Dec 2026)
+- [x] Home hero photo: Shakirah's story photo; Teen Mothers feature box: Esther's photo (2 Dec 2026). Swap in new teen-mum photos from Dorcas when they arrive
 - [x] WhatsApp button removed (2 Dec 2026): not requested by Dorcas. Can be added back if she wants it and supplies a number
 - [ ] Photos & videos (+ Luganda subtitle translations)
 - [x] Address for the Google Map (About + Contact): office at Kitemu Central, Kyengera, Wakiso; P.O. Box 209871 Kampala GPO (2 Dec 2026)
