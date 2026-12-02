@@ -26,7 +26,7 @@ and remove the div's `role` and `aria-label`. Gallery images: swap `placeholder.
 - [ ] Donation platform decision → replace the "Online giving is coming soon" card on Support Us
 - [x] Funding proposal PDF → `assets/docs/dscf-funding-proposal.pdf` (contact email added on the last page, 23 Nov 2026)
 - [x] Full beneficiary stories (Shakirah, Esther, Malita Isha) + Kilisiru article (added 23 Nov 2026, plus Elvis)
-- [ ] Team: Dorcas and Asiimwe for now (third card removed 23 Nov 2026). Still needed: communities served
+- [x] Team: Dorcas and Asiimwe for now (third card removed 23 Nov 2026). Communities line on About now general (Kilisiru / Kitemu, Kyengera)
 - [x] Registration: CBO Reg. No. WCBO/26/159 (Wakiso District, expires 8 Feb 2028, renew before then) + URSB company name. Company number not shown (not required)
 - [ ] Confirm drafted values and FAQ answers marked `[Dorcas to confirm …]`
 - [ ] Domain → then add sitemap.xml and absolute `og:image` URL, and add the website address to the funding proposal's last page (next to the email)
