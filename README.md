@@ -19,7 +19,7 @@ replace the `<span class="photo__label">…</span>` with `<img src="assets/image
 and remove the div's `role` and `aria-label`. Gallery images: swap `placeholder.svg` for the real file.
 
 ## Still needed from Dorcas (search the code for `TODO` and `[`)
-- [x] Home hero photo: Shakirah's story photo; Teen Mothers feature box: Esther's photo (2 Dec 2026). Swap in new teen-mum photos from Dorcas when they arrive
+- [x] Home hero photo: outreach photo with children chosen by Dorcas (7 Dec 2026); Teen Mothers feature box: Esther's photo (2 Dec 2026). Swap in new teen-mum photos from Dorcas when they arrive
 - [x] Netlify Forms: form detection switched on and email notification to Deethesamaritanmother@gmail.com added (2 Dec 2026). Gmail inbox must confirm Netlify's verification email before notifications are sent
 - [ ] Gallery: 4 real photos for now (Shakirah, Esther, Malita Isha, Kilisiru); empty tiles removed 2 Dec 2026. Add new field photos from Dorcas
 - [x] Google Search Console: deethesamaritan.org verified (keep the google-site-verification TXT record in Cloudflare) and sitemap submitted (2 Dec 2026). Add Dorcas as an owner later
